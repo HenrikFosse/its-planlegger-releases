@@ -1,1 +1,1 @@
-{"version":"1.8.20","notes":"Hjelpetekstene brytes nå bare når vinduet er for smalt. «Fila leses bare på denne PC-en» er fjernet fra Ny elev."}
+{"version":"1.8.21","notes":"Hjelpetekstene brytes etter vindusbredden, og vinduet kan klemmes smalt igjen etter at det er gjort bredere."}
