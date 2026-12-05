@@ -1,4 +1,4 @@
 {
-  "version": "v1.5.3",
-  "notes": "Toppfeltet står fast øverst når du bytter fane."
+  "version": "v1.5.4",
+  "notes": "Fanene ligger på egen rad i toppfeltet, så vinduet får plass på stående skjermer."
 }
