@@ -1,4 +1,4 @@
 {
-  "version": "v1.5.4",
-  "notes": "Fanene ligger på egen rad i toppfeltet, så vinduet får plass på stående skjermer."
+  "version": "v1.5.5",
+  "notes": "Toppfeltet er én rad igjen. Klikk på Tide-logoen for å se etter oppdatering. Versjon vises under tittelen."
 }
