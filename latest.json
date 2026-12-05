@@ -1,4 +1,4 @@
 {
-  "version": "v1.5.1",
-  "notes": "Vinduet hopper ikke lenger i størrelse når du bytter fane."
+  "version": "v1.5.2",
+  "notes": "Fanene ligger nå i toppfeltet."
 }
