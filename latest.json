@@ -1,4 +1,4 @@
 {
-  "version": "v1.1.0",
-  "notes": "Ny fane Innstillinger. Første gang programmet startes velger du avdeling (foreløpig bare Sunnhordland)."
+  "version": "v1.1.1",
+  "notes": "Lagre ferdig ark: hvis arket har kolonnene Turer og Kollektivtilbud per dag, behandles de som Timeplan (null og grått ved deling til/fra)."
 }
