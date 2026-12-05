@@ -1,4 +1,4 @@
 {
-  "version": "v1.5.9",
-  "notes": "Hjelpetekstene bryter over flere linjer, så Kommuner og andre faner ikke krever et ekstra bredt vindu."
+  "version": "v1.6.0",
+  "notes": "Programmet er alltid i mørk modus, uansett hva Windows er satt til."
 }
