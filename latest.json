@@ -1,4 +1,4 @@
 {
-  "version": "v1.4.2",
-  "notes": "Elevliste: elevdetaljene vises i fire kolonner side om side, uten scrolling."
+  "version": "v1.4.3",
+  "notes": "Toppfeltet tegnes riktig når vinduet endrer størrelse (ingen hvite streker)."
 }
