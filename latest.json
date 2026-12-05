@@ -1,4 +1,4 @@
 {
-  "version": "v1.0.3",
-  "notes": "Lagre ferdig ark: all tekst i det ferdige arket er nå skriftstørrelse 9."
+  "version": "v1.0.4",
+  "notes": "Eksporter alle skoler: skolenavn og koder er ikke lenger i fet skrift, som i arbeidsboka di."
 }
