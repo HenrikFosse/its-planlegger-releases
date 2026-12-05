@@ -1,4 +1,4 @@
 {
-  "version": "v1.6.0",
-  "notes": "Programmet er alltid i mørk modus, uansett hva Windows er satt til."
+  "version": "v1.6.1",
+  "notes": "Alle nedtrekkslister er mørke, og markert linje i listene (skoler, elever, kommuner) er mørk grønn med hvit tekst."
 }
