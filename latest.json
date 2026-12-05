@@ -1,4 +1,4 @@
 {
-  "version": "v1.0.4",
-  "notes": "Eksporter alle skoler: skolenavn og koder er ikke lenger i fet skrift, som i arbeidsboka di."
+  "version": "v1.0.5",
+  "notes": "Eksporter alle skoler: VGS-skolene står i fet skrift, som i arbeidsboka."
 }
