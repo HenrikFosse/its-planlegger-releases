@@ -1,4 +1,4 @@
 {
-  "version": "v1.4.1",
-  "notes": "Elevliste: mørk tabell i mørk modus, lesbar markering, og elevdetaljene delt i bolker (Elev, Skole, Transport, Bestilling, Timeplan)."
+  "version": "v1.4.2",
+  "notes": "Elevliste: elevdetaljene vises i fire kolonner side om side, uten scrolling."
 }
