@@ -1,4 +1,4 @@
 {
-  "version": "v1.1.1",
-  "notes": "Lagre ferdig ark: hvis arket har kolonnene Turer og Kollektivtilbud per dag, behandles de som Timeplan (null og grått ved deling til/fra)."
+  "version": "v1.2.0",
+  "notes": "Innstillinger: skolelisten kan lagres i OneDrive, så du har de samme skolene hjemme og på jobben."
 }
