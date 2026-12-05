@@ -1,4 +1,4 @@
 {
-  "version": "v1.4.3",
-  "notes": "Toppfeltet tegnes riktig når vinduet endrer størrelse (ingen hvite streker)."
+  "version": "v1.4.4",
+  "notes": "Kommune-feltet i Skoler er nå mørkt i mørk modus."
 }
