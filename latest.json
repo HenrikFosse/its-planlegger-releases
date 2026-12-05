@@ -1,1 +1,1 @@
-{"version":"1.13.1","notes":"De to Hjemkommune-kolonnene heter nå «Hjemkommune (Elev)» og «Hjemkommune (Adresse)» i oppsettet. I Excel står bare «Hjemkommune», med mindre begge er valgt."}
+{"version":"1.13.2","notes":"Standardoppsettet for eksport er nå de 40 kolonnene Sunnhordland bruker, i samme rekkefølge som i Skyss-arket."}
