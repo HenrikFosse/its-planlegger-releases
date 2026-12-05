@@ -1,4 +1,4 @@
 {
-  "version": "v1.5.8",
-  "notes": "Logo helt til venstre, tittel rett ved siden av, fanene etter tittelen."
+  "version": "v1.5.9",
+  "notes": "Hjelpetekstene bryter over flere linjer, så Kommuner og andre faner ikke krever et ekstra bredt vindu."
 }
