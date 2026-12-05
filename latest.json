@@ -1,4 +1,4 @@
 {
-  "version": "v1.3.0",
-  "notes": "Skoler: «Nytt skoleår» lager utkast for alle skoler til neste år, grupperer skoler med lik rute, og lar deg merke skoler som ferdige. Skoler med elever i Skyss-arket får en stjerne."
+  "version": "v1.4.0",
+  "notes": "Ny fane Elevliste: alle elever fra Skyss-arkene du åpner samles i én liste med søk, filter (aktive/kommende/avsluttet) og eksport til Excel."
 }
