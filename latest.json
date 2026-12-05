@@ -1,1 +1,1 @@
-{"version":"1.13.3","notes":"«Særskilt behov» (programmets egen kolonne) er tatt ut av eksportoppsettet. Bruk Skyss sine «Særskilte behov» og «Type særskilt behov»."}
+{"version":"1.13.4","notes":"Kolonnene i Elevliste følger nå eksportoppsettet, i samme rekkefølge. Endrer du oppsettet, endres tabellen med en gang."}
