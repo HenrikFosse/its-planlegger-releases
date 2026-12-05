@@ -1,4 +1,1 @@
-{
-  "version": "v1.6.1",
-  "notes": "Alle nedtrekkslister er mørke, og markert linje i listene (skoler, elever, kommuner) er mørk grønn med hvit tekst."
-}
+{"version":"1.6.2","notes":"Retter krasj ved oppstart i 1.6.1."}
