@@ -1,1 +1,1 @@
-{"version":"1.13.2","notes":"Standardoppsettet for eksport er nå de 40 kolonnene Sunnhordland bruker, i samme rekkefølge som i Skyss-arket."}
+{"version":"1.13.3","notes":"«Særskilt behov» (programmets egen kolonne) er tatt ut av eksportoppsettet. Bruk Skyss sine «Særskilte behov» og «Type særskilt behov»."}
