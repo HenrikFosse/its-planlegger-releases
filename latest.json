@@ -1,4 +1,4 @@
 {
-  "version": "v1.2.0",
-  "notes": "Innstillinger: skolelisten kan lagres i OneDrive, så du har de samme skolene hjemme og på jobben."
+  "version": "v1.2.1",
+  "notes": "«Velg mappe…» bruker nå vanlig Utforsker-vindu med OneDrive, adresselinje og søk."
 }
