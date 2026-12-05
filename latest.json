@@ -1,4 +1,4 @@
 {
-  "version": "v1.5.0",
-  "notes": "Ny fane Kommuner: sett avdelingens egen K-kode per kommune. Endringer oppdaterer alle skolene i kommunen, i alle skoleår."
+  "version": "v1.5.1",
+  "notes": "Vinduet hopper ikke lenger i størrelse når du bytter fane."
 }
