@@ -1,4 +1,4 @@
 {
-  "version": "v1.0.6",
-  "notes": "Skoler: Sk-kode, kommune og K-kode fylles inn for skoler som manglet dem, og kommer med i eksporten."
+  "version": "v1.1.0",
+  "notes": "Ny fane Innstillinger. Første gang programmet startes velger du avdeling (foreløpig bare Sunnhordland)."
 }
