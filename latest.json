@@ -1,4 +1,4 @@
 {
-  "version": "v1.0.5",
-  "notes": "Eksporter alle skoler: VGS-skolene står i fet skrift, som i arbeidsboka."
+  "version": "v1.0.6",
+  "notes": "Skoler: Sk-kode, kommune og K-kode fylles inn for skoler som manglet dem, og kommer med i eksporten."
 }
