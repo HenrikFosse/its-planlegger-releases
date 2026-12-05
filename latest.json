@@ -1,1 +1,1 @@
-{"version":"1.11.1","notes":"Flytt opp og Flytt ned i eksportoppsettet virker nå."}
+{"version":"1.12.0","notes":"Eksportoppsettet er delt i to: kryss av hva som skal med, og sett rekkefølgen i en vannrett rad som ligner Excel (dra eller bruk pilene)."}
