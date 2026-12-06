@@ -1,1 +1,1 @@
-{"version":"1.13.5","notes":"E-post vises nå under Elev i infoboksen når den finnes i Skyss-arket."}
+{"version":"1.13.6","notes":"Bestillinger med to adresser (samme Bestilling Id) blir nå to linjer i Elevliste, én per adresse. Les inn Skyss-arket på nytt for å få dem inn."}
