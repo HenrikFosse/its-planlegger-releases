@@ -1,1 +1,1 @@
-{"version":"1.14.7","notes":"Feilsøking: når du åpner Elevliste, skriver programmet hvor delene av vinduet ligger til layout-elevliste.txt."}
+{"version":"1.14.8","notes":"Rettet tomrommet over og under innholdet i alle faner: siden får nå hele høyden under toppfeltet."}
