@@ -1,1 +1,1 @@
-{"version":"1.14.0","notes":"Når Skyss sender en ny bestilling for en elev som allerede har en aktiv eller kommende linje, spør programmet om den nye skal overta (og fra hvilken dato) eller om begge skal være aktive."}
+{"version":"1.14.1","notes":"Ny knapp «Tøm lista…» nederst til høyre i Elevliste, med «Er du sikker?» først."}
