@@ -1,1 +1,1 @@
-{"version":"1.14.3","notes":"Tabellen i Elevliste tar nå den ledige høyden, så det blir ikke tom plass under hjelpeteksten."}
+{"version":"1.14.4","notes":"Elevliste bruker nå smale kanter og mindre avstand, og hjelpeteksten tar bare den høyden den trenger, så tabellen får mer plass."}
