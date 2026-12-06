@@ -1,1 +1,1 @@
-{"version":"1.13.6","notes":"Bestillinger med to adresser (samme Bestilling Id) blir nå to linjer i Elevliste, én per adresse. Les inn Skyss-arket på nytt for å få dem inn."}
+{"version":"1.14.0","notes":"Når Skyss sender en ny bestilling for en elev som allerede har en aktiv eller kommende linje, spør programmet om den nye skal overta (og fra hvilken dato) eller om begge skal være aktive."}
