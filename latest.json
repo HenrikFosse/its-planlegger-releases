@@ -1,1 +1,1 @@
-{"version":"1.14.9","notes":"Fargene i Turkalender, ferdig ark og Elevliste-eksport er nå faste koder som er nøyaktig like eksemplene dine slik Excel viser dem, uansett tema."}
+{"version":"1.14.10","notes":"Ferdig ark fra Ny elev: grønnfargen er borte. Bare «Type særskilt behov» blir gul, når den har noe annet enn «Ingen» og «Annet». «null» er fortsatt grå."}
